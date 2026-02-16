@@ -1,4 +1,16 @@
-Full Sail DEX
+# Full Sail DEX (ArigatoALMM)
+
+> See `AGENTS.md` for agentic navigation.
+
+This repository currently contains a **design blueprint** for a production-grade CLAMM/ALMM engine on Sui.
+
+Source blueprint:
+- `ALMM.move` (Move-like pseudocode; not yet a compiled Sui Move package)
+
+---
+
+## Overview
+
 Full Sail is a next-generation Decentralized Exchange (DEX) on the Sui blockchain, engineered from the ground up to maximize Return on Emissions (ROE) and create the most capital-efficient and sustainable AMM ever designed.
 
 Incubated by Aftermath Finance and backed by the Sui Foundation, Full Sail moves beyond the incremental improvements of existing ve(3,3) models to pioneer a new, more efficient paradigm we call ve(4,4).
@@ -81,14 +93,11 @@ Move Language Extension for your IDE
 Build & Test:
 
 # Clone the repository
-git clone [your-repo-url]
-cd [your-repo-name]
+git clone https://github.com/arigatoexpress/ArigatoALMM.git
+cd ArigatoALMM
 
-# Build the package
-sui move build
-
-# Run tests
-sui move test
+NOTE: this repo is **not yet** structured as a buildable Sui Move package. `ALMM.move` is a blueprint and will need
+package scaffolding + type adaptations before `sui move build` will work.
 
 License
 The source code for Full Sail is licensed under the Business Source License 1.1 (BSL 1.1).
